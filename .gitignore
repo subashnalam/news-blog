@@ -32,9 +32,11 @@ test.env
 payload.db
 payload.db.bak
 
-# technical memory files (exclude from public)
+# technical memory and assistant files (exclude from public)
 AGENTS.md
 /docs/
+/.agent/
+/.cursor/
 
 # debug
 npm-debug.log*
