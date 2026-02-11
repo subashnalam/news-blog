@@ -1,0 +1,110 @@
+## Issue Tracking Template
+
+For future issues, use this template:
+
+```markdown
+## Issue #[Number]: [Brief Description]
+
+### Issue Summary
+[Clear description of the problem]
+
+### Date Reported
+[YYYY-MM-DD]
+
+### Date Resolved
+[YYYY-MM-DD or "Open"]
+
+### Severity
+[HIGH/MEDIUM/LOW]
+
+### Affected Components
+- **Files**: [list of files]
+- **Routes**: [list of routes]
+- **APIs/Collections**: [list of APIs or CMS collections]
+
+### Symptoms
+1. [Symptom 1]
+2. [Symptom 2]
+3. [Symptom 3]
+
+### Root Cause Analysis
+#### Primary Issues
+1. [Root cause 1]
+2. [Root cause 2]
+
+#### Technical Details
+- [Technical detail 1]
+- [Technical detail 2]
+
+### Solution Implemented
+#### Code Changes
+```tsx
+// BEFORE: [old code]
+// AFTER: [new code]
+```
+
+#### Key Fixes
+1. [Fix 1]
+2. [Fix 2]
+3. [Fix 3]
+
+#### Files Modified
+- [File 1]
+- [File 2]
+
+#### New Dependencies/Imports
+```tsx
+[import statements]
+```
+
+### Testing Results
+| Test Case | Expected Result | Actual Result | Status |
+|-----------|-----------------|---------------|--------|
+| [Test 1] | [Expected] | [Actual] | ✅/❌ |
+
+### Verification Steps
+1. [Step 1]
+2. [Step 2]
+3. [Step 3]
+
+### Impact Assessment
+- **User Experience**: [Impact]
+- **Performance**: [Impact]
+- **Security**: [Impact]
+- **Accessibility**: [Impact]
+
+### Lessons Learned
+1. [Lesson 1]
+2. [Lesson 2]
+
+### Related Documentation
+- [Link 1]
+- [Link 2]
+
+### Future Improvements
+1. [Improvement 1]
+2. [Improvement 2]
+```
+
+---
+
+## Maintenance Notes
+
+### Common Issues to Watch For
+1. **CMS Content Not Updating**: Check if data fetching is working but rendering is hardcoded
+2. **Hydration Errors**: Look for locale-dependent formatting or client/server mismatches
+3. **TypeScript Errors**: Verify all CMS data types match frontend expectations
+4. **Image Loading Issues**: Check media collection permissions and URL generation
+
+### Debugging Tips
+1. **Check Network Tab**: Verify API responses contain expected data
+2. **Console Log Data**: Temporarily log fetched data to verify structure
+3. **Type Checking**: Run `npx tsc --noEmit` to catch type mismatches early
+4. **Component Isolation**: Test components in isolation to identify rendering issues
+
+### Best Practices
+1. **Always use dynamic rendering** for CMS content
+2. **Add proper null checks** for all optional fields
+3. **Use consistent formatting** to avoid hydration warnings
+4. **Document component props** and data expectations
+5. **Test edge cases** (empty content, missing images, etc.)
